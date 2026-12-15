@@ -1,1 +1,4 @@
-placeholder
+This is a Brave Creators publisher verification file.
+
+Domain: lx7r.github.io
+Token: 7ce2c9aa68b97d8b5396eb71c4884261ce324dd00cf47d80965e4300fdcb8910
