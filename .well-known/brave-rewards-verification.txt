@@ -1,9 +1,9 @@
 This is a Brave Creators publisher verification file.
 
 Domain: lx7r.github.io
-Token: f65e7968b699727df46e976c112bff623d4dd9a034da4a3744481baf11ee7214
+Token: 4058918e0a02b7d8a2148f67652ddf27f2791789a5a1d4c5d9349055f16bf8c7
 
 This is a Brave Creators publisher verification file.
 
 Domain: lx7r.github.io
-Token: 6e3d7c70e0a7cab653570de3c414db64a719fe5cbaa9dd33d9e3a8086705ee87
+Token: 1f03c0b7e3983278d49ab52a502ce73322e1c540ebc1cb6a92a9d8fcef14b91e
