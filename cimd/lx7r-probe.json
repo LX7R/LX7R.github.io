@@ -1,1 +1,0 @@
-{"client_id":"https://lx7r.github.io/cimd/lx7r-probe.json","client_name":"LX7R security research probe","redirect_uris":["https://lx7r.github.io/cimd/callback"],"grant_types":["authorization_code"],"response_types":["code"],"token_endpoint_auth_method":"none","scope":"openid"}
